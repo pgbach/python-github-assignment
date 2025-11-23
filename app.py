@@ -1,4 +1,5 @@
 print("Welcome to my Python program!")
+print("Hello, World!")
 try:
     sales = int(input("How many sales did you get today? ")) #this will prompt the user to enter a number
 except ValueError:#If the user enters something that is not a number, this will catch the error

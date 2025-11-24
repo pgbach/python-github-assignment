@@ -1,7 +1,7 @@
 print("Welcome to my Python program!")
 print("Hello, World!")
 try:
-    sales = int(input("How many sales did you get today? ")) #this will prompt the user to enter a number
+    sales = int(input("How many sales did you get today? ")) #this will prompt the user to enter a number and convert it to an integer
 except ValueError:#If the user enters something that is not a number, this will catch the error
     print("Please enter a valid number.")
     exit()

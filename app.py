@@ -7,3 +7,4 @@ except ValueError:#If the user enters something that is not a number, this will 
     exit()
 weekly_sales = sales * 7 #This will calculate the sales for a week. Moreover, it multiplies the daily sales by 7
 print(f"After a week, you have made {weekly_sales} sales this week.")#This will print out the total sales for the week
+print("Thank you for using my program!")
